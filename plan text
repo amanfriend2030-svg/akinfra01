@@ -1,0 +1,12 @@
+ak-infra-projects/
+│
+├── index.html
+├── package.json
+├── vite.config.js
+├── capacitor.config.json
+├── src/
+│   ├── main.jsx
+│   ├── App.jsx
+│   └── style.css
+└── public/
+    └── manifest.webmanifest
